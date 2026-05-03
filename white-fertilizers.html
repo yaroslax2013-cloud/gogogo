@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fertilizers for Healthy Garden Soil</title>
+<meta name="description" content="A practical guide to choosing and using fertilizers for home gardens, lawns, vegetables, and potted plants.">
+<style>
+:root {
+    --page: #f6f7f4;
+    --paper: #ffffff;
+    --ink: #1f2933;
+    --muted: #61707f;
+    --line: #dce3d5;
+    --green: #2e7d32;
+    --green-soft: #e9f4e7;
+    --gold: #d79b28;
+    --soil: #8a5a36;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--page);
+    color: var(--ink);
+}
+
+a {
+    color: var(--green);
+}
+
+.site {
+    max-width: 980px;
+    margin: 0 auto;
+    background: var(--paper);
+    min-height: 100vh;
+    box-shadow: 0 0 0 1px rgba(31,41,51,0.06);
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 900;
+}
+
+.logo {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    background: var(--green-soft);
+    color: var(--green);
+    font-size: 22px;
+    font-weight: 900;
+}
+
+.nav {
+    display: flex;
+    gap: 14px;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.nav a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.article-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.95fr);
+    gap: 30px;
+    align-items: center;
+    padding: 38px 24px 30px;
+    border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+    margin: 0 0 12px;
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 0;
+    font-size: 44px;
+    line-height: 1.04;
+    letter-spacing: 0;
+}
+
+.dek {
+    margin: 16px 0 0;
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.55;
+}
+
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.pill {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 7px 10px;
+    background: #fbfcfa;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.garden-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 18px;
+    background:
+        linear-gradient(180deg, #f9fbf7, #eef6ea);
+}
+
+.garden-card svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.caption {
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 30px;
+    padding: 28px 24px 44px;
+}
+
+.toc {
+    align-self: start;
+    position: sticky;
+    top: 16px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px;
+    background: #fbfcfa;
+}
+
+.toc b {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.toc a {
+    display: block;
+    padding: 7px 0;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.3;
+    text-decoration: none;
+}
+
+.article {
+    max-width: 690px;
+}
+
+.article h2 {
+    margin: 28px 0 10px;
+    font-size: 28px;
+    line-height: 1.16;
+    letter-spacing: 0;
+}
+
+.article h2:first-child {
+    margin-top: 0;
+}
+
+.article h3 {
+    margin: 20px 0 8px;
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+.article p {
+    margin: 0 0 14px;
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.68;
+}
+
+.article ul {
+    margin: 0 0 16px;
+    padding-left: 20px;
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 16px 0 20px;
+}
+
+.info {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 13px;
+    background: #fbfcfa;
+}
+
+.info b {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--green);
+    font-size: 22px;
+}
+
+.info span {
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    margin: 16px 0 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 560px;
+    background: #fff;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+tr:last-child td {
+    border-bottom: 0;
+}
+
+th {
+    background: var(--green-soft);
+    color: #244b27;
+    font-weight: 900;
+}
+
+.callout {
+    border: 1px solid #ead7a8;
+    border-radius: 8px;
+    padding: 14px;
+    background: #fff9e8;
+    color: #4a3512;
+    font-size: 15px;
+    line-height: 1.55;
+}
+
+.footer {
+    padding: 20px 24px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+@media (max-width: 760px) {
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+    }
+
+    .article-head {
+        grid-template-columns: 1fr;
+        padding-top: 28px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .dek {
+        font-size: 16px;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .toc {
+        position: static;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+<body>
+<main class="site">
+    <header class="topbar">
+        <div class="brand">
+            <div class="logo">G</div>
+            <span>Green Soil Journal</span>
+        </div>
+        <nav class="nav" aria-label="Article sections">
+            <a href="#basics">Basics</a>
+            <a href="#types">Types</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#safety">Safety</a>
+        </nav>
+    </header>
+
+    <section class="article-head">
+        <div>
+            <p class="eyebrow">Home gardening guide</p>
+            <h1>How to Choose Fertilizer for Healthy Garden Soil</h1>
+            <p class="dek">A simple, practical article for gardeners who want stronger roots, steady growth, and fewer mistakes when feeding plants.</p>
+            <div class="meta">
+                <span class="pill">Reading time: 6 minutes</span>
+                <span class="pill">Updated guide</span>
+                <span class="pill">For lawns, vegetables, and pots</span>
+            </div>
+        </div>
+        <figure class="garden-card">
+            <svg viewBox="0 0 560 390" role="img" aria-label="Illustration of garden soil, roots, leaves, and fertilizer nutrients">
+                <rect x="0" y="0" width="560" height="390" rx="8" fill="#f8fbf6"/>
+                <circle cx="448" cy="72" r="42" fill="#f3c45a"/>
+                <path d="M0 250 C72 218 128 226 196 246 C282 272 350 226 430 240 C488 250 528 278 560 260 L560 390 L0 390 Z" fill="#8a5a36"/>
+                <path d="M0 286 C86 264 160 286 236 300 C310 314 388 284 454 296 C504 304 536 322 560 316 L560 390 L0 390 Z" fill="#6f4429"/>
+                <path d="M275 248 C274 217 272 189 254 164" stroke="#2e7d32" stroke-width="12" stroke-linecap="round" fill="none"/>
+                <path d="M258 169 C219 147 196 116 198 80 C234 83 267 104 285 137 C279 152 270 162 258 169 Z" fill="#3fa34d"/>
+                <path d="M280 162 C314 137 350 127 382 140 C369 176 339 198 301 202 C290 191 283 179 280 162 Z" fill="#2e7d32"/>
+                <path d="M274 248 C246 276 222 303 204 338" stroke="#d9c8a7" stroke-width="7" stroke-linecap="round" fill="none"/>
+                <path d="M274 248 C300 280 318 312 330 350" stroke="#d9c8a7" stroke-width="7" stroke-linecap="round" fill="none"/>
+                <path d="M274 270 C258 290 244 306 230 318" stroke="#d9c8a7" stroke-width="5" stroke-linecap="round" fill="none"/>
+                <path d="M286 282 C302 300 316 316 338 326" stroke="#d9c8a7" stroke-width="5" stroke-linecap="round" fill="none"/>
+                <g font-family="Arial, Helvetica, sans-serif" font-weight="900" text-anchor="middle">
+                    <circle cx="90" cy="96" r="36" fill="#e9f4e7" stroke="#2e7d32" stroke-width="3"/>
+                    <text x="90" y="103" font-size="24" fill="#2e7d32">N</text>
+                    <circle cx="142" cy="158" r="32" fill="#fff3d6" stroke="#d79b28" stroke-width="3"/>
+                    <text x="142" y="166" font-size="22" fill="#9a6811">P</text>
+                    <circle cx="454" cy="174" r="34" fill="#eef3ff" stroke="#4978c7" stroke-width="3"/>
+                    <text x="454" y="182" font-size="23" fill="#2f5ea8">K</text>
+                </g>
+                <g fill="#ffffff" opacity="0.72">
+                    <circle cx="70" cy="328" r="7"/>
+                    <circle cx="122" cy="306" r="5"/>
+                    <circle cx="422" cy="318" r="6"/>
+                    <circle cx="482" cy="338" r="4"/>
+                </g>
+            </svg>
+            <p class="caption">Fertilizers add nutrients, but healthy soil also depends on water, organic matter, roots, and seasonal timing.</p>
+        </figure>
+    </section>
+
+    <section class="content">
+        <aside class="toc">
+            <b>On this page</b>
+            <a href="#basics">What fertilizer does</a>
+            <a href="#npk">NPK numbers</a>
+            <a href="#types">Organic vs mineral</a>
+            <a href="#schedule">When to apply</a>
+            <a href="#safety">Safe use</a>
+        </aside>
+
+        <article class="article">
+            <h2 id="basics">What fertilizer actually does</h2>
+            <p>Fertilizer helps replace nutrients that plants remove from soil as they grow. In a home garden, those nutrients can be used up by vegetables, flowers, grass, and repeated watering. A balanced feeding plan supports stronger roots, deeper leaf color, better flowering, and more reliable harvests.</p>
+            <p>The most important habit is to fertilize based on the plant and the season, not on guesswork. A tomato bed, a lawn, and a small indoor pot do not need the same amount of food. Too little fertilizer can slow growth, while too much can burn roots or push weak, leafy growth.</p>
+
+            <div class="info-grid">
+                <div class="info">
+                    <b>N</b>
+                    <span>Nitrogen supports leafy growth and green color.</span>
+                </div>
+                <div class="info">
+                    <b>P</b>
+                    <span>Phosphorus supports roots, flowering, and early growth.</span>
+                </div>
+                <div class="info">
+                    <b>K</b>
+                    <span>Potassium helps stress tolerance and overall plant strength.</span>
+                </div>
+            </div>
+
+            <h2 id="npk">How to read NPK numbers</h2>
+            <p>Most fertilizer bags show three numbers, such as 10-10-10 or 5-10-5. These numbers describe the percentage of nitrogen, phosphorus, and potassium. A balanced fertilizer has similar numbers. A lawn fertilizer often has more nitrogen. A flower or fruiting plant formula may place more emphasis on phosphorus and potassium.</p>
+            <p>If you are unsure, start with a mild balanced fertilizer and follow the label. For garden beds, a soil test is the best way to avoid adding nutrients that are already present.</p>
+
+            <h2 id="types">Common fertilizer types</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Type</th>
+                            <th>Best for</th>
+                            <th>What to know</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Compost</td>
+                            <td>Soil structure and long-term fertility</td>
+                            <td>Feeds slowly and improves water holding ability.</td>
+                        </tr>
+                        <tr>
+                            <td>Granular fertilizer</td>
+                            <td>Garden beds, lawns, shrubs</td>
+                            <td>Easy to spread and usually works over several weeks.</td>
+                        </tr>
+                        <tr>
+                            <td>Liquid fertilizer</td>
+                            <td>Potted plants and quick correction</td>
+                            <td>Works fast, but needs careful dilution.</td>
+                        </tr>
+                        <tr>
+                            <td>Slow-release fertilizer</td>
+                            <td>Containers and low-maintenance feeding</td>
+                            <td>Releases nutrients gradually with moisture and temperature.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 id="schedule">When to apply fertilizer</h2>
+            <p>Most plants benefit from feeding during active growth. For many gardens, this means spring and early summer. Vegetables may need light follow-up feeding as they start flowering or forming fruit. Lawns are usually fed when grass is actively growing, not during heat stress or drought.</p>
+            <ul>
+                <li>Water dry soil before applying strong fertilizer.</li>
+                <li>Avoid fertilizing sick or wilted plants until the cause is clear.</li>
+                <li>Do not apply more than the label recommends.</li>
+                <li>Keep fertilizer off leaves unless the product is made for foliar use.</li>
+            </ul>
+
+            <h2 id="safety">Safe and responsible use</h2>
+            <p>Fertilizers are useful, but they should be handled carefully. Store products away from children and pets, keep bags sealed, and wash hands after use. Avoid spreading fertilizer before heavy rain because nutrients can wash away into drains, ponds, or streams.</p>
+            <div class="callout">A good rule: feed the soil gently, watch how plants respond, and adjust slowly. Healthy gardens are built through steady care, not one heavy application.</div>
+
+            <h2>Final thought</h2>
+            <p>The best fertilizer choice depends on your plants, your soil, and your routine. Start with compost or a mild balanced product, read the label, and keep notes through the season. Over time, those small observations make garden care simpler and more predictable.</p>
+        </article>
+    </section>
+
+    <footer class="footer">
+        This article is for general gardening information only. Product labels, local soil conditions, and regional climate should guide final fertilizer decisions.
+    </footer>
+</main>
+</body>
+</html>
